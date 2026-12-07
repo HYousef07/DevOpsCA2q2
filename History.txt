@@ -1,0 +1,104 @@
+    1  history -w
+    2  mkdir DevopsCA2
+    3  cd DevopsCA2
+    4  git clone git@github.com:pearse1104/devopsCA2q1.git
+    5  cd devopsCA2q1
+    6  ls
+    7  cd ..
+    8  git clone https://github.com/HYousef07/DevOpsCA2q1.git
+    9  cd DevOpsCA2q1
+   10  cp ../devopsCA2q1/index.html; cp -r ../devopsCA2q1/cicd.yml
+   11  cd ..
+   12  cd devopsCA2q1
+   13  ls
+   14  cat cicd.yml
+   15  cd ..
+   16  cd DevopsCA2q1
+   17  cd DevOpsCA2q1
+   18  cp ../devopsCA2q1/index.html .
+   19  cp -r ../devopsCA2q1/cicd.yml
+   20  cp -r ../devopsCA2q1/cicd.yml .
+   21  ls
+   22  git status
+   23  git add cicd.yml index.html; git commit -m "Pushing to repo"; git push origin
+   24  nano index.html
+   25  nano cicd.yml
+   26  git add cicd.yml; git commit -m "Fixed file"; git push origin main
+   27  git add .github/workflows/cicd.yml
+   28  mkdir .github
+   29  cd .github
+   30  mkdir workflows
+   31  cd workflows
+   32  nano cicd.yml
+   33  cd ..
+   34  cat cicd.yml
+   35  cd .github
+   36  cd workflows
+   37  nano cicd.yml
+   38  git add .github/workflows/cicd.yml
+   39  ls
+   40  git status
+   41  cd ..
+   42  git add .github/workflows/cicd.yml
+   43  git commit -m "Correct path"
+   44  git push origin main
+   45  git remote set-url origin git@github.com:HYousef07/DevOpsCA2q1.git
+   46  git remote -v
+   47  git push origin main
+   48  whoami > Me.txt
+   49  history > History.txt
+   50  ls
+   51  git status
+   52  git add History.txt Me.txt; git commit -m "Part 6"; git push origin main
+   53  cd ..
+   54  git clone git@github.com:pearse1104/devopsCA2q2.git
+   55  cd devopsCA2q2
+   56  ls
+   57  cat bash-ci.yml
+   58  cat hello.sh
+   59  cat index.html
+   60  mkdir .github
+   61  cd .github
+   62  mkdir workflows
+   63  cd workflows
+   64  nano bash-ci.yml
+   65  cd ..
+   66  ls
+   67  nano hello.sh
+   68  git status
+   69  cd ..
+   70  git clone https://github.com/HYousef07/DevOpsCA2q2.git
+   71  cd DevOpsCA2q2
+   72  cp ../devopsCA2q2/hello.sh.
+   73  cp ../devopsCA2q2/hello.sh .
+   74  cp ../devopsCA2q2/index.html .
+   75  cp -r ../devopsCA2q2/bash-ci.yml .
+   76  ls
+   77  cat hello.sh
+   78  cat bash-ci.yml
+   79  cat .github/workflows/bash-ci.yml
+   80  ls
+   81  mkdir .github
+   82  cd .github
+   83  cd workflows
+   84  mkdir workflows
+   85  cd workflows
+   86  ls
+   87  nano bash.yml
+   88  cd ..
+   89  ls
+   90  git add hello.sh bash-ci.yml index.html; git commit -m "Pushing files"; git push origin main
+   91  git add .github/workflows bash-ci.yml; git commit -m "Fixed file correct path"; git push origin main
+   92  git remote set-url origin git@github.com:HYousef07/DevOpsCA2q2.git
+   93  git add .github/workflows bash-ci.yml; git commit -m "Fixed file correct path"; git push origin main
+   94  nano .github/workflows/bash-ci.yml
+   95  git switch -c BASH-CI
+   96  ls
+   97  nano hello.sh
+   98  git add hello.sh .github/workflows/bash-ci.yml
+   99  git commit -m "Part13"
+  100  git push origin main
+  101  git push -u origin BASH-CI
+  102  git switch main
+  103  whoami > Me.txt
+  104  history > History.txt
